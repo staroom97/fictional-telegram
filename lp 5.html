@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>諭吉連続失踪事件 〜消えたお金の謎を追え〜</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0c09;--paper:#1a1610;--paper2:#221e17;--ink:#f0ead8;--ink-dim:#9a9080;--ink-faint:#3a3328;--gold:#c8952a;--gold-light:#e8b84b;--gold-faint:rgba(200,149,42,0.12);--red:#c0392b;--red-faint:rgba(192,57,43,0.15);--line:rgba(200,149,42,0.2)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Noto Serif JP',serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");pointer-events:none;z-index:9999}
+.caution-tape{background:repeating-linear-gradient(-45deg,var(--gold) 0px,var(--gold) 20px,var(--bg) 20px,var(--bg) 40px);height:8px;width:100%;opacity:.55}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:80px 40px;position:relative;overflow:hidden;text-align:center}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 20%,rgba(0,0,0,.75) 100%);pointer-events:none}
+.hero::after{content:'';position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:300px;height:700px;background:radial-gradient(ellipse at top,rgba(200,149,42,.12) 0%,transparent 70%);pointer-events:none}
+.case-stamp{display:inline-block;border:2px solid var(--red);color:var(--red);font-family:'Noto Sans JP',sans-serif;font-size:11px;font-weight:700;letter-spacing:.3em;padding:6px 18px;transform:rotate(-2deg);margin-bottom:48px;position:relative;z-index:2;animation:fadeIn 1s ease both}
+.case-stamp::before{content:'●';margin-right:8px;font-size:8px;animation:blink 1.5s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.hero-title{font-size:clamp(40px,6.5vw,84px);font-weight:900;letter-spacing:.05em;line-height:1.2;margin-bottom:20px;position:relative;z-index:2;animation:fadeUp 1s .2s ease both;opacity:0;text-shadow:0 0 80px rgba(200,149,42,.25)}
+.hero-title .yuki{color:var(--gold-light)}
+.hero-sub{font-family:'Noto Sans JP',sans-serif;font-size:15px;color:var(--ink-dim);letter-spacing:.2em;margin-bottom:64px;position:relative;z-index:2;animation:fadeUp 1s .4s ease both;opacity:0}
+.hero-divider{width:1px;height:64px;background:linear-gradient(to bottom,var(--gold),transparent);margin:0 auto 64px;position:relative;z-index:2;animation:fadeIn 1s .6s ease both;opacity:0}
+.hero-body{max-width:540px;position:relative;z-index:2;animation:fadeUp 1s .8s ease both;opacity:0}
+.prose{max-width:600px;margin:0 auto;padding:80px 40px;text-align:center}
+.prose p{font-size:clamp(17px,2.2vw,22px);line-height:2.6;color:var(--ink);letter-spacing:.05em}
+.prose .big{font-size:clamp(26px,4vw,44px);font-weight:700;line-height:1.6;margin:32px 0}
+.prose .big em{font-style:normal;color:var(--gold-light)}
+.prose .dim{color:var(--ink-dim)}
+.prose .mono{font-family:'Noto Sans JP',sans-serif;font-size:12px;letter-spacing:.3em;color:var(--gold);font-weight:700}
+.divider-line{width:60px;height:1px;background:var(--gold);margin:48px auto;opacity:.4}
+.section-em{display:block;font-family:'Noto Sans JP',sans-serif;font-size:10px;letter-spacing:.35em;color:var(--gold);font-weight:700;margin-bottom:14px;text-align:center}
+.tape-divider{width:100%;padding:28px 0;overflow:hidden}
+.tape-divider::before{content:'DO NOT CROSS \2500\2500 DO NOT CROSS \2500\2500 DO NOT CROSS \2500\2500 DO NOT CROSS \2500\2500 DO NOT CROSS \2500\2500 DO NOT CROSS \2500\2500 DO NOT CROSS \2500\2500 DO NOT CROSS \2500\2500 DO NOT CROSS \2500\2500';display:block;font-family:'Noto Sans JP',sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--bg);background:var(--gold);padding:7px 0;white-space:nowrap;transform:rotate(-.8deg);opacity:.65}
+
+/* WANTED */
+.wanted-section{background:var(--paper);padding:80px 40px;position:relative;overflow:hidden}
+.wanted-section::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(200,149,42,.04) 39px,rgba(200,149,42,.04) 40px);pointer-events:none}
+.wanted-inner{max-width:860px;margin:0 auto;position:relative;z-index:2}
+.wanted-intro{text-align:center;margin-bottom:64px}
+.wanted-alert{display:inline-block;background:var(--red);color:#fff;font-family:'Noto Sans JP',sans-serif;font-size:13px;font-weight:700;letter-spacing:.3em;padding:8px 28px;margin-bottom:28px;animation:blink 1.5s infinite}
+.wanted-intro-title{font-size:clamp(22px,3vw,34px);font-weight:900;letter-spacing:.06em;margin-bottom:24px;line-height:1.5}
+.wanted-intro-body{font-family:'Noto Sans JP',sans-serif;font-size:14px;line-height:2.6;color:var(--ink-dim)}
+.wanted-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:16px}
+.wanted-card{background:var(--paper2);border:1px solid var(--ink-faint);position:relative;overflow:hidden;transition:transform .3s}
+.wanted-card:hover{transform:translateY(-3px)}
+.wanted-card::before{content:'WANTED';position:absolute;top:14px;right:-24px;background:var(--red);color:#fff;font-family:'Noto Sans JP',sans-serif;font-size:9px;font-weight:700;letter-spacing:.2em;padding:3px 40px;transform:rotate(45deg);opacity:.5;z-index:0;pointer-events:none}
+.wc-header{background:var(--red);padding:10px 20px;display:flex;align-items:center;gap:10px}
+.wc-num{font-family:'Noto Sans JP',sans-serif;font-size:10px;font-weight:700;letter-spacing:.2em;color:rgba(255,255,255,.75)}
+.wc-badge{font-family:'Noto Sans JP',sans-serif;font-size:10px;font-weight:700;letter-spacing:.12em;color:#fff;margin-left:auto;background:rgba(0,0,0,.25);padding:2px 10px}
+.wc-photo{background:linear-gradient(135deg,#2a2018,#1a1410);height:110px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--ink-faint);font-size:54px;position:relative}
+.wc-header{position:relative;z-index:1}
+.wc-body{position:relative;z-index:1}
+.wc-body{padding:20px 20px 18px}
+.wc-name{font-size:18px;font-weight:900;letter-spacing:.04em;margin-bottom:4px}
+.wc-alias{font-family:'Noto Sans JP',sans-serif;font-size:11px;color:var(--gold);letter-spacing:.12em;margin-bottom:14px;min-height:18px}
+.wc-features-label{font-family:'Noto Sans JP',sans-serif;font-size:10px;letter-spacing:.25em;color:var(--ink-dim);font-weight:700;margin-bottom:7px}
+.wc-list{list-style:none;padding:0;margin:0 0 14px}
+.wc-list li{font-family:'Noto Sans JP',sans-serif;font-size:13px;line-height:1.9;color:var(--ink-dim);padding-left:14px;position:relative}
+.wc-list li::before{content:'▸';position:absolute;left:0;color:var(--gold);font-size:10px;top:4px}
+.wc-note{font-family:'Noto Sans JP',sans-serif;font-size:12px;color:var(--ink-dim);line-height:1.9;margin-bottom:14px;font-style:italic}
+.wc-damage{border-top:1px solid var(--ink-faint);padding-top:12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.wc-damage-label{font-family:'Noto Sans JP',sans-serif;font-size:10px;letter-spacing:.2em;color:var(--ink-dim);font-weight:700;flex-shrink:0}
+.wc-damage-val{font-size:13px;font-weight:700;color:var(--gold-light);letter-spacing:.03em;text-align:right}
+.wc-damage-val.unknown{color:var(--red);font-size:20px;letter-spacing:.15em}
+.wanted-card.wide{grid-column:1/-1}
+.wanted-card.wide .wc-photo{height:80px;font-size:42px}
+.wanted-epilogue{margin-top:48px;border:1px solid var(--gold);padding:44px 40px;text-align:center;background:rgba(200,149,42,.04);position:relative}
+.wanted-epilogue::before{content:'重要情報';position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--paper);padding:0 16px;font-family:'Noto Sans JP',sans-serif;font-size:10px;letter-spacing:.3em;color:var(--gold);font-weight:700}
+.epilogue-body{font-size:clamp(16px,2vw,20px);line-height:3;color:var(--ink-dim)}
+.epilogue-body em{font-style:normal;color:var(--gold-light);font-weight:700}
+
+/* INVEST */
+.invest-section{padding:80px 40px;max-width:680px;margin:0 auto}
+.invest-block{border:1px solid var(--ink-faint);background:var(--paper);padding:36px;margin-bottom:12px;position:relative}
+.invest-block::before{content:attr(data-label);position:absolute;top:-12px;left:24px;background:var(--gold);color:var(--bg);font-family:'Noto Sans JP',sans-serif;font-size:10px;font-weight:700;letter-spacing:.2em;padding:3px 12px}
+.invest-block h3{font-size:19px;font-weight:700;margin-bottom:14px;letter-spacing:.05em}
+.invest-block p{font-family:'Noto Sans JP',sans-serif;font-size:14px;line-height:2;color:var(--ink-dim)}
+
+/* SCHEDULE */
+.schedule-section{background:var(--paper);padding:80px 40px}
+.schedule-inner{max-width:580px;margin:0 auto}
+.schedule-header{text-align:center;margin-bottom:56px}
+.schedule-item{display:grid;grid-template-columns:130px 1fr}
+.sched-date{padding:24px 20px 24px 0;border-right:1px solid var(--line);position:relative}
+.sched-date::after{content:'';position:absolute;right:-5px;top:50%;transform:translateY(-50%);width:9px;height:9px;border-radius:50%;background:var(--gold);border:2px solid var(--paper);box-shadow:0 0 0 3px rgba(200,149,42,.25)}
+.sched-label{font-family:'Noto Sans JP',sans-serif;font-size:10px;letter-spacing:.2em;color:var(--gold);font-weight:700;display:block;margin-bottom:4px}
+.sched-when{font-size:16px;font-weight:700;letter-spacing:.05em}
+.sched-content{padding:24px 0 24px 28px;border-bottom:1px solid var(--ink-faint)}
+.sched-content h4{font-size:16px;font-weight:700;margin-bottom:6px;letter-spacing:.04em}
+.sched-content p{font-family:'Noto Sans JP',sans-serif;font-size:13px;color:var(--ink-dim);line-height:1.8}
+
+/* WHO */
+.who-section{padding:80px 40px;max-width:640px;margin:0 auto}
+.who-list{margin-top:40px}
+.who-item{display:flex;gap:18px;padding:22px 0;border-bottom:1px solid var(--ink-faint);align-items:flex-start}
+.who-item:first-child{border-top:1px solid var(--ink-faint)}
+.who-check{width:26px;height:26px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;color:var(--gold);font-size:10px}
+.who-text{font-size:15px;line-height:1.7;letter-spacing:.04em}
+.who-text small{display:block;font-family:'Noto Sans JP',sans-serif;font-size:12px;color:var(--ink-dim);margin-top:4px}
+.not-for{margin-top:48px;padding:32px;border:1px solid var(--ink-faint);background:var(--red-faint);border-left:3px solid var(--red)}
+.not-for h4{font-family:'Noto Sans JP',sans-serif;font-size:12px;letter-spacing:.15em;color:var(--red);font-weight:700;margin-bottom:14px}
+.not-for p{font-family:'Noto Sans JP',sans-serif;font-size:14px;line-height:2.1;color:var(--ink-dim)}
+
+/* ENTRY */
+.entry-section{padding:100px 40px;text-align:center;position:relative;overflow:hidden;background:var(--paper)}
+.entry-section::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(to right,transparent,var(--gold),transparent)}
+.entry-section::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(to right,transparent,var(--gold),transparent)}
+.entry-inner{max-width:540px;margin:0 auto;position:relative;z-index:2}
+.entry-title{font-size:clamp(26px,4vw,42px);font-weight:900;line-height:1.6;margin-bottom:40px;letter-spacing:.05em}
+.recruit-box{border:1px solid var(--gold);padding:40px;margin:0 0 40px;position:relative;background:rgba(200,149,42,.04)}
+.recruit-box::before{content:'捜査員募集';position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--paper);padding:0 16px;font-family:'Noto Sans JP',sans-serif;font-size:10px;letter-spacing:.3em;color:var(--gold);font-weight:700}
+.recruit-row{display:flex;justify-content:center;gap:48px;flex-wrap:wrap}
+.recruit-label{font-family:'Noto Sans JP',sans-serif;font-size:10px;letter-spacing:.2em;color:var(--gold);font-weight:700;margin-bottom:8px}
+.recruit-value{font-size:22px;font-weight:700;letter-spacing:.05em}
+.btn-entry{display:inline-block;background:var(--gold);color:var(--bg);font-family:'Noto Sans JP',sans-serif;font-size:15px;font-weight:700;letter-spacing:.2em;padding:18px 52px;border:none;cursor:pointer;transition:all .3s;text-decoration:none}
+.btn-entry:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 8px 32px rgba(200,149,42,.25)}
+.donate-note{margin-top:24px;font-family:'Noto Sans JP',sans-serif;font-size:13px;color:var(--ink-dim);line-height:2.2}
+.donate-note strong{color:var(--gold-light)}
+footer{padding:28px 40px;text-align:center;font-family:'Noto Sans JP',sans-serif;font-size:11px;color:var(--ink-faint);letter-spacing:.12em}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:680px){
+  .wanted-grid{grid-template-columns:1fr}
+  .wanted-card.wide{grid-column:1}
+  .schedule-item{grid-template-columns:100px 1fr}
+  .recruit-row{gap:28px}
+}
+</style>
+</head>
+<body>
+
+<div class="caution-tape"></div>
+
+<div class="hero">
+  <div class="case-stamp">CASE FILE #2026-04 ── 捜査中</div>
+  <h1 class="hero-title"><span class="yuki">諭吉</span>連続失踪事件</h1>
+  <p class="hero-sub">〜 消えたお金の謎を追え 〜</p>
+  <div class="hero-divider"></div>
+  <div class="hero-body">
+    <p style="font-size:clamp(16px,2vw,20px);line-height:2.8;color:var(--ink-dim);">最近、こんなことありませんか？</p>
+  </div>
+</div>
+
+<div class="prose reveal">
+  <p class="big">「…あれ？」</p>
+  <p class="dim">確かにいたはずの諭吉が<br>月末にはいない。</p>
+  <div class="divider-line"></div>
+  <p class="dim">収入はある。<br>特別な贅沢もしていない。</p>
+  <p class="big" style="margin-top:40px;">それなのに<br>なぜか<br>お金が残らない。</p>
+  <p class="dim" style="margin-top:40px;">これは偶然でしょうか。</p>
+  <p class="big" style="margin-top:20px;">それとも<br><em>事件</em>でしょうか。</p>
+</div>
+
+<div class="tape-divider"></div>
+
+<div class="prose reveal">
+  <p class="mono">── 調査を始めてみると ──</p>
+  <p style="margin-top:24px;" class="dim">ある共通点が見えてきました。</p>
+  <p style="margin-top:24px;" class="dim">諭吉が消えるとき<br>そこにはいつも</p>
+  <p class="big" style="font-size:clamp(52px,9vw,108px);color:var(--gold-light);margin:48px 0;letter-spacing:-.02em;">感情</p>
+  <p class="dim" style="line-height:3.2;">疲れた日。<br>寂しい夜。<br>未来への不安。</p>
+  <p class="big" style="margin-top:48px;font-size:clamp(20px,3vw,30px);">「今日はいいよね」</p>
+  <p class="dim" style="margin-top:24px;">そう言った瞬間、諭吉は静かに姿を消す。</p>
+</div>
+
+<div class="tape-divider"></div>
+
+<div class="prose reveal">
+  <p class="dim">そこで決めました。</p>
+  <p class="big" style="margin-top:24px;">この事件を<br><em>本気で捜査する。</em></p>
+  <p class="dim" style="margin-top:40px;line-height:3.2;">30日間<br>自分のお金の流れを<br>観察してみる。</p>
+</div>
+
+<div class="tape-divider"></div>
+
+<div class="prose reveal">
+  <p class="mono">── このコミュニティは ──</p>
+  <p class="big" style="color:var(--ink-dim);margin-top:20px;font-size:clamp(18px,2.5vw,28px);">節約講座では<em style="color:var(--red);">ありません</em></p>
+  <p class="dim" style="margin-top:32px;line-height:3.2;">我慢もしません。<br>無理もしません。</p>
+  <p class="big" style="margin-top:48px;">ただ一つやることは</p>
+  <p class="big" style="margin-top:16px;"><em>諭吉が消える理由を<br>捜査して解決すること。</em></p>
+</div>
+
+<!-- WANTED SECTION -->
+<div class="wanted-section">
+  <div class="wanted-inner">
+
+    <div class="wanted-intro reveal">
+      <div class="wanted-alert">🚨 指名手配 🚨</div>
+      <h2 class="wanted-intro-title">諭吉連続失踪事件<br>重要参考人</h2>
+      <p class="wanted-intro-body">
+        現在、全国で諭吉の連続失踪事件が発生しています。<br>
+        捜査の結果、以下の容疑者が浮上しました。<br>
+        心当たりのある方はすぐに通報...ではなく<br>
+        <strong style="color:var(--ink);">捜査に参加してください。</strong>
+      </p>
+    </div>
+
+    <div class="wanted-grid">
+
+      <div class="wanted-card reveal">
+        <div class="wc-header"><span class="wc-num">指名手配 1</span><span class="wc-badge">常習犯</span></div>
+        <div class="wc-photo">🏪</div>
+        <div class="wc-body">
+          <div class="wc-name">コンビニ常習犯</div>
+          <div class="wc-alias">通称：ちょっとだけ犯</div>
+          <div class="wc-features-label">特徴</div>
+          <ul class="wc-list"><li>「ついでに」が口癖</li><li>レジ前に弱い</li><li>毎日現れる</li></ul>
+          <div class="wc-damage"><span class="wc-damage-label">被害額</span><span class="wc-damage-val">月 5,000〜15,000円</span></div>
+        </div>
+      </div>
+
+      <div class="wanted-card reveal">
+        <div class="wc-header"><span class="wc-num">指名手配 2</span><span class="wc-badge">夜間活動</span></div>
+        <div class="wc-photo">📦</div>
+        <div class="wc-body">
+          <div class="wc-name">ワンクリック犯</div>
+          <div class="wc-alias">&nbsp;</div>
+          <div class="wc-features-label">特徴</div>
+          <ul class="wc-list"><li>深夜に活動</li><li>「必要だった」と供述</li><li>段ボールを残して去る</li></ul>
+          <div class="wc-damage"><span class="wc-damage-label">被害額</span><span class="wc-damage-val">月 10,000〜50,000円</span></div>
+        </div>
+      </div>
+
+      <div class="wanted-card reveal">
+        <div class="wc-header"><span class="wc-num">指名手配 3</span><span class="wc-badge">潜伏中</span></div>
+        <div class="wc-photo">☕</div>
+        <div class="wc-body">
+          <div class="wc-name">カフェ潜伏犯</div>
+          <div class="wc-alias">&nbsp;</div>
+          <div class="wc-features-label">特徴</div>
+          <ul class="wc-list"><li>居心地の良い場所に潜む</li><li>作業を理由に出没</li><li>ラテを好む</li></ul>
+          <div class="wc-damage"><span class="wc-damage-label">被害額</span><span class="wc-damage-val">月 8,000〜20,000円</span></div>
+        </div>
+      </div>
+
+      <div class="wanted-card reveal">
+        <div class="wc-header"><span class="wc-num">指名手配 4</span><span class="wc-badge">感情型</span></div>
+        <div class="wc-photo">😮‍💨</div>
+        <div class="wc-body">
+          <div class="wc-name">ストレス型犯行</div>
+          <div class="wc-alias">&nbsp;</div>
+          <div class="wc-features-label">特徴</div>
+          <ul class="wc-list"><li>疲れている日に出現</li><li>「今日はいいよね」と囁く</li><li>甘いものとセット</li></ul>
+          <div class="wc-damage"><span class="wc-damage-label">被害額</span><span class="wc-damage-val">月 5,000〜30,000円</span></div>
+        </div>
+      </div>
+
+      <div class="wanted-card reveal">
+        <div class="wc-header"><span class="wc-num">指名手配 5</span><span class="wc-badge">善意型</span></div>
+        <div class="wc-photo">🤝</div>
+        <div class="wc-body">
+          <div class="wc-name">人間関係犯</div>
+          <div class="wc-alias">&nbsp;</div>
+          <div class="wc-features-label">特徴</div>
+          <ul class="wc-list"><li>飲み会</li><li>プレゼント</li><li>お付き合い</li></ul>
+          <div class="wc-note">悪意なし。しかし被害は大きい。</div>
+          <div class="wc-damage"><span class="wc-damage-label">被害額</span><span class="wc-damage-val">月 10,000〜40,000円</span></div>
+        </div>
+      </div>
+
+      <div class="wanted-card reveal">
+        <div class="wc-header"><span class="wc-num">指名手配 6</span><span class="wc-badge">高額被害</span></div>
+        <div class="wc-photo">📚</div>
+        <div class="wc-body">
+          <div class="wc-name">学び依存犯</div>
+          <div class="wc-alias">&nbsp;</div>
+          <div class="wc-features-label">特徴</div>
+          <ul class="wc-list"><li>「役に立ちそう」</li><li>「今度こそ変わる」</li></ul>
+          <div class="wc-note">しかし——見ない。続かない。次を探す。</div>
+          <div class="wc-damage"><span class="wc-damage-label">被害額</span><span class="wc-damage-val">10,000〜300,000円</span></div>
+        </div>
+      </div>
+
+      <div class="wanted-card reveal">
+        <div class="wc-header"><span class="wc-num">指名手配 7</span><span class="wc-badge">長期潜伏</span></div>
+        <div class="wc-photo">📱</div>
+        <div class="wc-body">
+          <div class="wc-name">サブスク潜伏犯</div>
+          <div class="wc-alias">&nbsp;</div>
+          <div class="wc-features-label">特徴</div>
+          <ul class="wc-list"><li>静かに潜む</li><li>解約されない</li><li>存在を忘れられる</li></ul>
+          <div class="wc-damage"><span class="wc-damage-label">被害額</span><span class="wc-damage-val">年間 10,000〜50,000円</span></div>
+        </div>
+      </div>
+
+      <div class="wanted-card wide reveal">
+        <div class="wc-header"><span class="wc-num">指名手配 8</span><span class="wc-badge" style="background:rgba(120,20,10,.8);">最重要容疑者</span></div>
+        <div class="wc-photo">👤</div>
+        <div class="wc-body">
+          <div class="wc-name">無意識犯</div>
+          <div class="wc-alias">&nbsp;</div>
+          <div class="wc-features-label">特徴</div>
+          <ul class="wc-list" style="columns:2;gap:20px"><li>覚えていない</li><li>記憶がない</li><li>最も多い</li></ul>
+          <div class="wc-damage"><span class="wc-damage-label">被害額</span><span class="wc-damage-val unknown">不明</span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="wanted-epilogue reveal">
+      <p class="epilogue-body">
+        この事件の特徴は<br>
+        犯人が外にいないこと。<br><br>
+        ほとんどの場合<br>
+        犯人は<br>
+        <em>自分の行動の中にいる。</em>
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<!-- INVESTIGATION -->
+<div class="invest-section">
+  <div style="text-align:center;margin-bottom:56px;" class="reveal">
+    <span class="section-em">INVESTIGATION METHOD</span>
+    <h2 style="font-size:clamp(22px,3vw,32px);font-weight:900;letter-spacing:.06em;margin-top:12px;">この事件の捜査方法</h2>
+  </div>
+  <div class="invest-block reveal" data-label="METHOD 01"><h3>📋 捜査ログ（毎日）</h3><p>今日のお金の動きを簡単に記録します。金額でも感情でも気づきでも何でもOK。「書いた」という事実が積み重なっていきます。</p></div>
+  <div class="invest-block reveal" data-label="METHOD 02"><h3>🎙️ 捜査会議（Zoom）</h3><p>捜査室発足会（キックオフ） ／ 月2回の捜査会議 ／ 事件報告会。仲間と一緒に捜査を進めます。一人ではたどり着けなかった真実が見えてきます。</p></div>
+  <div class="invest-block reveal" data-label="METHOD 03"><h3>🔭 プロファイリング</h3><p>ホロスコープを使って、あなたの「お金のとち狂いポイント」を分析します。自分のパターンを知ることが、捜査の最初の一歩です。</p></div>
+  <div class="invest-block reveal" data-label="FINAL"><h3>🛡️ 諭吉保護プログラム</h3><p>捜査の最後に、あなた専用の「諭吉保護ルール」を作ります。危険現場の対策・お金の使い方・お金が残る仕組みを、自分の言葉でまとめます。</p></div>
+</div>
+
+<div class="tape-divider"></div>
+
+<div class="prose reveal">
+  <p class="dim">30日後</p>
+  <p class="big" style="margin-top:16px;">あなたはきっと気づきます。</p>
+  <p class="big" style="color:var(--gold-light);font-size:clamp(22px,3.5vw,38px);margin-top:32px;">「犯人、こいつだったのか」</p>
+  <p class="dim" style="margin-top:48px;line-height:3.2;">そして不思議なことに<br>我慢していないのに<br>お金が残るようになります。</p>
+  <div class="divider-line"></div>
+  <p class="big">お金を管理するのではなく<br><em>お金と豊かに付き合う</em></p>
+  <p class="dim" style="margin-top:24px;">それがこのコミュニティです。</p>
+</div>
+
+<!-- SCHEDULE -->
+<div class="schedule-section">
+  <div class="schedule-inner">
+    <div class="schedule-header reveal">
+      <span class="section-em">OPERATION SCHEDULE</span>
+      <h2 style="font-size:clamp(22px,3vw,32px);font-weight:900;letter-spacing:.06em;margin-top:12px;">スケジュール</h2>
+    </div>
+    <div class="schedule-item reveal">
+      <div class="sched-date"><span class="sched-label">PRE</span><span class="sched-when">3/30<br><small style="font-size:11px;font-family:'Noto Sans JP';color:var(--ink-dim);">21:00〜</small></span></div>
+      <div class="sched-content"><h4>🏛️ 捜査室発足会（キックオフZoom）</h4><p>自己紹介・目標宣言・捜査開始。仲間と顔を合わせて事件に備えます。</p></div>
+    </div>
+    <div class="schedule-item reveal">
+      <div class="sched-date"><span class="sched-label">START</span><span class="sched-when">4/1</span></div>
+      <div class="sched-content"><h4>🚨 捜査開始</h4><p>30日間の捜査スタート。毎日の捜査ログ・プロファイリング配布。</p></div>
+    </div>
+    <div class="schedule-item reveal">
+      <div class="sched-date"><span class="sched-label">MID</span><span class="sched-when">4/5<br><small style="font-size:11px;font-family:'Noto Sans JP';color:var(--ink-dim);">21:00〜</small></span></div>
+      <div class="sched-content"><h4>🔍 捜査会議（第1回）</h4><p>最初の1週間で見えてきた手がかりを共有。仲間の発見が自分の気づきになる。</p></div>
+    </div>
+    <div class="schedule-item reveal">
+      <div class="sched-date"><span class="sched-label">MID</span><span class="sched-when">4/19<br><small style="font-size:11px;font-family:'Noto Sans JP';color:var(--ink-dim);">21:00〜</small></span></div>
+      <div class="sched-content"><h4>🔍 捜査会議（第2回）</h4><p>犯人像が見えてきた頃。変化した行動・残ったお金を報告し合います。</p></div>
+    </div>
+    <div class="schedule-item reveal">
+      <div class="sched-date"><span class="sched-label">END</span><span class="sched-when">4/30</span></div>
+      <div class="sched-content"><h4>🛡️ 諭吉保護プログラム完成</h4><p>あなた専用の保護ルールが完成。30日の捜査が形になります。</p></div>
+    </div>
+    <div class="schedule-item reveal">
+      <div class="sched-date"><span class="sched-label">AFTER</span><span class="sched-when">5/11<br><small style="font-size:11px;font-family:'Noto Sans JP';color:var(--ink-dim);">21:00〜</small></span></div>
+      <div class="sched-content"><h4>📊 事件報告会</h4><p>1ヶ月後の変化を全員で報告。「犯人」はどこにいたか、答え合わせをします。</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- WHO -->
+<div class="who-section">
+  <div class="reveal" style="text-align:center;">
+    <span class="section-em">WANTED</span>
+    <h2 style="font-size:clamp(22px,3vw,32px);font-weight:900;letter-spacing:.06em;margin-top:12px;">一番面白くなる人</h2>
+    <p style="font-family:'Noto Sans JP';font-size:13px;color:var(--ink-dim);margin-top:12px;line-height:2;">このコミュニティはこんな人が来るととても面白くなります。</p>
+  </div>
+  <div class="who-list">
+    <div class="who-item reveal"><div class="who-check">◆</div><div class="who-text">収入はあるのにお金が残らない人<small>「どこに消えたか」を本気で知りたい人</small></div></div>
+    <div class="who-item reveal"><div class="who-check">◆</div><div class="who-text">学ぶのは好きだけど活かしきれていない人<small>「学び事件」の当事者かもしれません。それを知るだけで変わります。</small></div></div>
+    <div class="who-item reveal"><div class="who-check">◆</div><div class="who-text">自分の心理を観察するのが好きな人<small>捜査はまず自分への観察から。その視点がある人は伸びが速い。</small></div></div>
+    <div class="who-item reveal"><div class="who-check">◆</div><div class="who-text">人の話を聞くのも好きな人<small>捜査は一人よりチームの方が深まります。</small></div></div>
+    <div class="who-item reveal"><div class="who-check">◆</div><div class="who-text">ユーモアを忘れずに人生を整えたい人<small>真剣に、でも楽しく。それがこのコミュニティのトーンです。</small></div></div>
+  </div>
+  <div class="not-for reveal">
+    <h4>⚠ 逆に向いていないかもしれない人</h4>
+    <p>「節約術だけ知りたい」という人にはあまり向いていないかもしれません。<br><br>ここでやるのは節約ではなく<br><strong style="color:var(--ink);">自分の行動と心理の捜査</strong><br>だからです。</p>
+  </div>
+</div>
+
+<!-- ENTRY -->
+<div class="entry-section" id="entry">
+  <div class="entry-inner">
+    <div class="reveal">
+      <span class="section-em">RECRUITMENT</span>
+      <h2 class="entry-title" style="margin-top:20px;">30日間<br>あなたの失踪する諭吉を<br>一緒に探しませんか？</h2>
+    </div>
+    <div class="recruit-box reveal">
+      <div class="recruit-row">
+        <div><div class="recruit-label">CASE NAME</div><div class="recruit-value" style="font-size:15px;letter-spacing:.06em;">諭吉連続失踪事件</div></div>
+        <div><div class="recruit-label">PERIOD</div><div class="recruit-value">4/1〜4/30</div></div>
+        <div><div class="recruit-label">CAPACITY</div><div class="recruit-value">20名</div></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <a href="#" class="btn-entry">捜査員に志願する</a>
+      <p class="donate-note">参加費は<strong>投げ銭制</strong>です。<br>価値を感じた分だけ、銀行振込でお送りください。<br>金額はあなたが決めてください。</p>
+    </div>
+  </div>
+</div>
+
+<div class="caution-tape"></div>
+<footer>© 2026 諭吉連続失踪事件 捜査本部</footer>
+
+<script>
+const obs=new IntersectionObserver((entries)=>{entries.forEach((e,i)=>{if(e.isIntersecting)setTimeout(()=>e.target.classList.add('visible'),i*60)})},{threshold:.08,rootMargin:'0px 0px -24px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
